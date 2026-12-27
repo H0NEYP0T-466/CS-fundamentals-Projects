@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/assets/banner.svg" width="100%" alt="CS Fundamentals — C++ programming and OOP projects">
+</p>
+
 # CS-fundamentals-Projects
 
 ![GitHub License](https://img.shields.io/github/license/H0NEYP0T-466/CS-fundamentals-Projects?style=for-the-badge&color=brightgreen)
