@@ -1,6 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title desc"><title id="title">CS Fundamentals — C++ projects</title><desc id="desc">An educational poster shows a bubble sort example, a template function and three original project icons inspired by the repository's programming fundamentals and OOP exercises.</desc>
-<rect width="1200" height="350" rx="13" fill="#fff7e9"/><path d="M0 0H417L388 350H0Z" fill="#263548"/><path d="M395 0h17l-28 350h-17z" fill="#e88e58"/>
-<g font-family="system-ui,sans-serif" fill="#fff7e9"><text x="38" y="59" font-size="18" font-weight="800" letter-spacing="3">C++ / STUDY COLLECTION</text><text x="38" y="130" font-size="72" font-weight="850">CS</text><text x="38" y="186" font-size="43" font-weight="800">Fundamentals</text><text x="38" y="232" font-size="26" fill="#f6c5a4">Practice → Projects</text></g>
-<g font-family="monospace" transform="translate(450 25)"><text x="0" y="30" font-size="25" fill="#263548" font-weight="700">01 / Bubble sort</text><g fill="#d7e2e9" stroke="#6b8ea0" stroke-width="2"><rect x="0" y="48" width="52" height="45" rx="7"/><rect x="65" y="48" width="52" height="45" rx="7"/><rect x="130" y="48" width="52" height="45" rx="7"/><rect x="195" y="48" width="52" height="45" rx="7"/><rect x="260" y="48" width="52" height="45" rx="7"/></g><g fill="#263548" font-size="24" text-anchor="middle"><text x="26" y="79">3</text><text x="91" y="79">1</text><text x="156" y="79">5</text><text x="221" y="79">2</text><text x="286" y="79">4</text></g><path d="M26 99Q57 137 91 99" fill="none" stroke="#db7336" stroke-width="3"/><path d="M83 108l8-9-1 12" fill="#db7336"/><g fill="#cfdfc9"><rect x="0" y="125" width="52" height="43" rx="6"/><rect x="65" y="125" width="52" height="43" rx="6"/><rect x="130" y="125" width="52" height="43" rx="6"/><rect x="195" y="125" width="52" height="43" rx="6"/><rect x="260" y="125" width="52" height="43" rx="6"/></g><g fill="#314d34" font-size="24" text-anchor="middle"><text x="26" y="154">1</text><text x="91" y="154">2</text><text x="156" y="154">3</text><text x="221" y="154">4</text><text x="286" y="154">5</text></g><text x="0" y="197" font-size="17" fill="#5e6e75">EXAMPLE ARRAY / SORTED</text></g>
-<g transform="translate(796 25)"><rect width="367" height="199" rx="12" fill="#263548"/><text x="18" y="31" font-family="monospace" font-size="23" font-weight="700" fill="#f5c3a3">02 / Templates</text><g font-family="monospace" font-size="20"><text x="18" y="73" fill="#c3daf1">template&lt;typename T&gt;</text><text x="18" y="106" fill="#fff7e9">T add(T a, T b) {</text><text x="32" y="139" fill="#aeddaf">return a + b;</text><text x="18" y="172" fill="#fff7e9">}</text></g></g>
-<path d="M437 236h725" stroke="#e9c9af" stroke-width="2"/><text x="448" y="267" font-size="23" font-family="monospace" font-weight="700" fill="#263548">03 / Projects</text><g font-family="system-ui,sans-serif" font-size="20" fill="#263548" font-weight="700"><rect x="450" y="280" width="211" height="44" rx="8" fill="#e7d9c0"/><text x="555" y="309" text-anchor="middle">Drug Store</text><rect x="675" y="280" width="230" height="44" rx="8" fill="#d5ddd6"/><text x="790" y="309" text-anchor="middle">Super Market</text><rect x="922" y="280" width="241" height="44" rx="8" fill="#edcdb8"/><text x="1042" y="309" text-anchor="middle">Virtual Pet</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">CS Fundamentals</title><desc id="desc">An editorial cover with sculptural amber programming braces surrounding a single geometric block, symbolizing the repository's C++ programming fundamentals and object-oriented projects.</desc>
+<defs>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#284963"/><stop offset="1" stop-color="#132b45"/></linearGradient>
+ <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffce82"/><stop offset=".5" stop-color="#f2a65e"/><stop offset="1" stop-color="#b96b3f"/></linearGradient>
+ <linearGradient id="body" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d3e2ea"/><stop offset="1" stop-color="#7095b0"/></linearGradient>
+ <clipPath id="crop"><rect width="1200" height="340" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#crop)">
+<rect width="1200" height="340" fill="#f4e9d5"/>
+<path d="M0 0H502L593 340H0Z" fill="url(#blue)"/>
+<path d="M453 0H468L563 340H548Z" fill="#f0aa65"/>
+<path d="M0 306L509 263L546 340H0Z" fill="#0e253c" opacity=".5"/>
+<ellipse cx="275" cy="297" rx="179" ry="22" fill="#132b45" opacity=".8"/>
+<!-- Two braces cradle a single solid module, the object-oriented programming motif. -->
+<g transform="translate(266 159)">
+ <path d="M-133-111H-105V-88H-118Q-131-88-131-70V-37Q-131-6-156 0Q-131 6-131 37V70Q-131 88-118 88H-105V111H-133Q-159 111-159 80V42Q-159 10-183 10H-190V-10H-183Q-159-10-159-42V-80Q-159-111-133-111Z" fill="#814a32" transform="translate(8 7)"/>
+ <path d="M-133-111H-105V-88H-118Q-131-88-131-70V-37Q-131-6-156 0Q-131 6-131 37V70Q-131 88-118 88H-105V111H-133Q-159 111-159 80V42Q-159 10-183 10H-190V-10H-183Q-159-10-159-42V-80Q-159-111-133-111Z" fill="url(#amber)" stroke="#ffdf9e" stroke-width="2"/>
+ <path d="M133-111H105V-88H118Q131-88 131-70V-37Q131-6 156 0Q131 6 131 37V70Q131 88 118 88H105V111H133Q159 111 159 80V42Q159 10 183 10H190V-10H183Q159-10 159-42V-80Q159-111 133-111Z" fill="#814a32" transform="translate(8 7)"/>
+ <path d="M133-111H105V-88H118Q131-88 131-70V-37Q131-6 156 0Q131 6 131 37V70Q131 88 118 88H105V111H133Q159 111 159 80V42Q159 10 183 10H190V-10H183Q159-10 159-42V-80Q159-111 133-111Z" fill="url(#amber)" stroke="#ffdf9e" stroke-width="2"/>
+ <path d="M0-95L92-45 0 8-92-45Z" fill="#e4edf2" stroke="#f5f7f7" stroke-width="2"/>
+ <path d="M-92-45L0 8V103L-92 50Z" fill="url(#body)"/>
+ <path d="M92-45L0 8V103L92 50Z" fill="#50799a"/>
+ <path d="M0-95L92-45 0 8-92-45Z" fill="none" stroke="#fff" stroke-width="2" opacity=".6"/>
+ <path d="M-73-34L0 10V82M0 10l72-44" fill="none" stroke="#c7ddeb" stroke-opacity=".65" stroke-width="2"/>
+ <path d="M-49 4h26v10h-8l18 15-18 15h8v10h-26V44h8V14h-8Z" fill="#edf4f6" opacity=".5" transform="skewY(30)"/>
+</g>
+<g font-family="system-ui,-apple-system,sans-serif" fill="#223c54"><text x="598" y="133" font-size="79" font-weight="850" letter-spacing="-4">CS</text><text x="598" y="198" font-size="64" font-weight="850" letter-spacing="-3.3">Fundamentals</text><text x="601" y="247" font-size="29" fill="#52697a">C++ practice, from concept to project.</text></g>
+</g></svg>
