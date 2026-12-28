@@ -1,29 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
-<title id="title">CS Fundamentals</title><desc id="desc">An editorial cover with sculptural amber programming braces surrounding a single geometric block, symbolizing the repository's C++ programming fundamentals and object-oriented projects.</desc>
-<defs>
- <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#284963"/><stop offset="1" stop-color="#132b45"/></linearGradient>
- <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffce82"/><stop offset=".5" stop-color="#f2a65e"/><stop offset="1" stop-color="#b96b3f"/></linearGradient>
- <linearGradient id="body" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d3e2ea"/><stop offset="1" stop-color="#7095b0"/></linearGradient>
- <clipPath id="crop"><rect width="1200" height="340" rx="18"/></clipPath>
-</defs>
-<g clip-path="url(#crop)">
-<rect width="1200" height="340" fill="#f4e9d5"/>
-<path d="M0 0H502L593 340H0Z" fill="url(#blue)"/>
-<path d="M453 0H468L563 340H548Z" fill="#f0aa65"/>
-<path d="M0 306L509 263L546 340H0Z" fill="#0e253c" opacity=".5"/>
-<ellipse cx="275" cy="297" rx="179" ry="22" fill="#132b45" opacity=".8"/>
-<!-- Two braces cradle a single solid module, the object-oriented programming motif. -->
-<g transform="translate(266 159)">
- <path d="M-133-111H-105V-88H-118Q-131-88-131-70V-37Q-131-6-156 0Q-131 6-131 37V70Q-131 88-118 88H-105V111H-133Q-159 111-159 80V42Q-159 10-183 10H-190V-10H-183Q-159-10-159-42V-80Q-159-111-133-111Z" fill="#814a32" transform="translate(8 7)"/>
- <path d="M-133-111H-105V-88H-118Q-131-88-131-70V-37Q-131-6-156 0Q-131 6-131 37V70Q-131 88-118 88H-105V111H-133Q-159 111-159 80V42Q-159 10-183 10H-190V-10H-183Q-159-10-159-42V-80Q-159-111-133-111Z" fill="url(#amber)" stroke="#ffdf9e" stroke-width="2"/>
- <path d="M133-111H105V-88H118Q131-88 131-70V-37Q131-6 156 0Q131 6 131 37V70Q131 88 118 88H105V111H133Q159 111 159 80V42Q159 10 183 10H190V-10H183Q159-10 159-42V-80Q159-111 133-111Z" fill="#814a32" transform="translate(8 7)"/>
- <path d="M133-111H105V-88H118Q131-88 131-70V-37Q131-6 156 0Q131 6 131 37V70Q131 88 118 88H105V111H133Q159 111 159 80V42Q159 10 183 10H190V-10H183Q159-10 159-42V-80Q159-111 133-111Z" fill="url(#amber)" stroke="#ffdf9e" stroke-width="2"/>
- <path d="M0-95L92-45 0 8-92-45Z" fill="#e4edf2" stroke="#f5f7f7" stroke-width="2"/>
- <path d="M-92-45L0 8V103L-92 50Z" fill="url(#body)"/>
- <path d="M92-45L0 8V103L92 50Z" fill="#50799a"/>
- <path d="M0-95L92-45 0 8-92-45Z" fill="none" stroke="#fff" stroke-width="2" opacity=".6"/>
- <path d="M-73-34L0 10V82M0 10l72-44" fill="none" stroke="#c7ddeb" stroke-opacity=".65" stroke-width="2"/>
- <path d="M-49 4h26v10h-8l18 15-18 15h8v10h-26V44h8V14h-8Z" fill="#edf4f6" opacity=".5" transform="skewY(30)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img">
+<title>CS Fundamentals</title><desc>A pixel cat represents a C++ virtual pet with feed, play and rest actions.</desc>
+<path fill="#fff1d4" d="M0 0h1200v300H0z"/>
+<g font-family="Arial,sans-serif" fill="#35294c">
+<text x="42" y="140" font-size="70" font-weight="bold" letter-spacing="-3">CS Fundamentals</text>
+<text x="47" y="201" font-size="32">C++ programming and OOP projects</text>
+<g transform="translate(664 46) scale(13)">
+<path d="M0 0h2v1h2v2h6V1h2V0h2v14h-2v2H2v-2H0z"/>
+<path fill="#ef8f43" d="M1 2h1v1h1v1h8V3h1V2h1v11h-2v2H3v-2H1z"/>
+<path d="M3 7h2v3H3zM9 7h2v3H9zM6 10h2v2H6zM4 12h2v1H4zM8 12h2v1H8z"/>
 </g>
-<g font-family="system-ui,-apple-system,sans-serif" fill="#223c54"><text x="598" y="133" font-size="79" font-weight="850" letter-spacing="-4">CS</text><text x="598" y="198" font-size="64" font-weight="850" letter-spacing="-3.3">Fundamentals</text><text x="601" y="247" font-size="29" fill="#52697a">C++ practice, from concept to project.</text></g>
-</g></svg>
+<g font-family="monospace" font-size="36">
+<text x="906" y="103">pet.feed()</text>
+<text x="906" y="162">pet.play()</text>
+<text x="906" y="221">pet.rest()</text>
+</g></g></svg>
